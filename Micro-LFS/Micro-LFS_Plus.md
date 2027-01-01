@@ -1,5 +1,7 @@
 # Micro Linux From Scratch Addons (Addon Book v0.95 for Main Book v0.95)
 
+Upstream Guide:`https://restruct.nekoweb.org/ulfs+/`
+
 # µLFS+ - Micro Linux From Scratch Addons (Addon Book v0.95 for Main Book v0.95)
 
 µLFS+ (also known as uLFS+) is a addon to the µLFS book that includes more software. Most of this guide assumes it is being ran from the µLFS system.
