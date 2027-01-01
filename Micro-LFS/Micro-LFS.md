@@ -1,5 +1,7 @@
 # Micro Linux From Scratch (Book v0.95)
 
+Upstream Guide: `https://restruct.nekoweb.org/ulfs/`
+
 # µLFS - Micro Linux From Scratch (Book v0.95)
 
 µLFS (also known as uLFS) is a minimal, bootable Linux system you can build in at most an hour (way shorter than other similar guides) as a simple base for your own Linux system.
