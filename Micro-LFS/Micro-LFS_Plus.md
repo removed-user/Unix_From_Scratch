@@ -1,6 +1,6 @@
 # Micro Linux From Scratch Addons (Addon Book v0.95 for Main Book v0.95)
 
-Upstream Guide:`https://restruct.nekoweb.org/ulfs+/`
+Upstream Guide: `https://restruct.nekoweb.org/ulfs+/`
 
 # µLFS+ - Micro Linux From Scratch Addons (Addon Book v0.95 for Main Book v0.95)
 
